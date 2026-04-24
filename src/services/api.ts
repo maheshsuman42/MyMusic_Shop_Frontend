@@ -1,6 +1,6 @@
 import { useAuthStore } from '../store/useAuthStore';
 
-export const API_URL = "https://mymusicsh.netlify.app/api"
+export const API_URL = "https://mymusic-shop-backend-4.onrender.com/api"
 
 const fetcher = async (url: string, options: RequestInit = {}) => {
   const token = useAuthStore.getState().token;
